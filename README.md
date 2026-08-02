@@ -1,6 +1,6 @@
 # Hi, I'm Prafull Ranjan 👋
 
-Backend Software Engineer with nearly 9 years of experience building and supporting enterprise retail applications.
+Software Engineer with nearly 9 years of experience building and supporting enterprise retail applications.
 
 I enjoy creating practical software solutions, automating repetitive workflows, and simplifying complex technical concepts through writing.
 
